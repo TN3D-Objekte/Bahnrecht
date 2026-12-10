@@ -33,9 +33,10 @@ BahnRecht hilft Bahnreisenden in Deutschland dabei, ihre gesetzlichen Fahrgastre
 - 📸 Screenshot aus der DB Navigator App hochladen — OCR erkennt Verspätung automatisch
 - 📋 Alle Tickettypen: D-Ticket, Zeitkarte, Einzelticket
 - 📄 Fertiges Anschreiben mit gesetzlicher Grundlage generieren
-- 📊 Sammelantrag für mehrere Fälle mit Übersichtstabelle
+- 📊 Sammelantrag für mehrere Fälle und mehrere Monate mit Übersichtstabelle
 - 💾 Verlauf mit Statustracking (Ausstehend → Beantragt → Erstattet)
-- 🔒 Alle Daten bleiben auf deinem Gerät — kein Server, kein Tracking
+- 🔒 Einträge nur lokal gespeichert — kein Konto, keine Cloud, kein Tracking
+- 🔄 Auto-Update abschaltbar (Profil → App-Updates)
 
 ---
 
@@ -49,13 +50,21 @@ BahnRecht hilft Bahnreisenden in Deutschland dabei, ihre gesetzlichen Fahrgastre
 | D-Ticket 1. Kl. | 2,25 € je Fall (max. 378 €/Jahr in BW) |
 | D-Ticket 2. Kl. | 1,50 € je Fall (max. 189 €/Jahr) |
 
-Gesetzliche Grundlage: § 17 Fahrgastrechte-VO (EU) 2021/782 · § 11 EVO
+Gesetzliche Grundlage: Art. 19 Fahrgastrechte-VO (EU) 2021/782 (Entschädigung), Art. 18 (Erstattung) · § 11 EVO
 
 ---
 
 ## Datenschutz
 
-Alle Daten bleiben ausschließlich auf deinem Gerät (localStorage). Es gibt keinen Server, keine Datenbank und kein Tracking. Die OCR-Erkennung läuft vollständig lokal in deinem Browser.
+Deine Einträge, Profildaten und Screenshots werden nur auf deinem Gerät gespeichert (localStorage) und an keinen Server geschickt. Es gibt kein Konto und kein Tracking. Die Texterkennung läuft lokal im Browser.
+
+Technisch bedingt baut die App aber Verbindungen auf, bei denen deine IP-Adresse an den jeweiligen Anbieter geht:
+
+- **GitHub Pages** (Hosting) — bei jedem Start mit Internet
+- **unpkg.com** — Bibliothek pdf-lib fürs DB-Formular, bei jedem Start
+- **cdn.jsdelivr.net** — Texterkennung (Tesseract.js + Sprachdaten), nur bei Nutzung
+
+Auto-Update: Standardmäßig lädt die App beim Start die aktuelle Version von GitHub. Unter Profil → App-Updates lässt sich das abschalten; dann startet sie aus der gespeicherten Kopie und aktualisiert nur auf Knopfdruck.
 
 ---
 
