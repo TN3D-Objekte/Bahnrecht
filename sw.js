@@ -1,6 +1,6 @@
 // BahnRecht Service Worker
 // Beim Update hier hochzählen → Browser lädt alles neu
-const CACHE_NAME = 'bahnrecht-v5';
+const CACHE_NAME = 'bahnrecht-v6';
 // App copy (bahnrecht.html) lives in its own, unversioned cache so it survives SW updates
 // (needed when auto-update is switched off). Settings are written by the page.
 const APP_CACHE = 'bahnrecht-app';
