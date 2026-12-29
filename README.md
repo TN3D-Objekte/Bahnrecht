@@ -31,6 +31,7 @@ BahnRecht hilft Bahnreisenden in Deutschland dabei, ihre gesetzlichen Fahrgastre
 ## Was BahnRecht kann
 
 - 📸 Screenshot aus der DB Navigator App hochladen — OCR erkennt Verspätung automatisch
+- ✨ Optional: Screenshot-Auslesen (auf Wunsch mit direktem Speichern im Verlauf) und E-Mail-Entwurf per Claude oder ChatGPT (eigener API-Schlüssel, standardmäßig aus)
 - 📋 Alle Tickettypen: D-Ticket, Zeitkarte, Einzelticket
 - 📄 Fertiges Anschreiben mit gesetzlicher Grundlage generieren
 - 📊 Sammelantrag für mehrere Fälle und mehrere Monate mit Übersichtstabelle
@@ -56,13 +57,14 @@ Gesetzliche Grundlage: Art. 19 Fahrgastrechte-VO (EU) 2021/782 (Entschädigung),
 
 ## Datenschutz
 
-Deine Einträge, Profildaten und Screenshots werden nur auf deinem Gerät gespeichert (localStorage) und an keinen Server geschickt. Es gibt kein Konto und kein Tracking. Die Texterkennung läuft lokal im Browser.
+Deine Einträge, Profildaten und Screenshots werden nur auf deinem Gerät gespeichert (localStorage) und an keinen Server geschickt. Es gibt kein Konto und kein Tracking. Die Texterkennung läuft lokal im Browser. Ausnahme: der freiwillige KI-Assistent (siehe unten).
 
 Technisch bedingt baut die App aber Verbindungen auf, bei denen deine IP-Adresse an den jeweiligen Anbieter geht:
 
 - **GitHub Pages** (Hosting) — bei jedem Start mit Internet
 - **unpkg.com** — Bibliothek pdf-lib fürs DB-Formular, bei jedem Start
 - **cdn.jsdelivr.net** — Texterkennung (Tesseract.js + Sprachdaten), nur bei Nutzung
+- **api.anthropic.com / api.openai.com** — nur mit eingeschaltetem KI-Assistenten: Screenshots und wenige Angaben für den E-Mail-Entwurf; Name, Adresse und IBAN aus dem Profil werden nicht gesendet
 
 Auto-Update: Standardmäßig lädt die App beim Start die aktuelle Version von GitHub. Unter Profil → App-Updates lässt sich das abschalten; dann startet sie aus der gespeicherten Kopie und aktualisiert nur auf Knopfdruck.
 
